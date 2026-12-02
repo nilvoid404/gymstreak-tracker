@@ -6,11 +6,11 @@
 
 | Metric | Value |
 |--------|-------|
-| Current Streak | **27 days** |
+| Current Streak | **28 days** |
 | Longest Streak | **89 days** |
-| Total Sessions | **86 sessions** |
-| Total Time | **120 hours** |
-| Last Updated | Tuesday, December 1, 2026 |
+| Total Sessions | **87 sessions** |
+| Total Time | **121 hours** |
+| Last Updated | Wednesday, December 2, 2026 |
 
 ## How This Works
 
