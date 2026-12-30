@@ -8,8 +8,8 @@
 |--------|-------|
 | Current Streak | **56 days** |
 | Longest Streak | **89 days** |
-| Total Sessions | **106 sessions** |
-| Total Time | **150 hours** |
+| Total Sessions | **107 sessions** |
+| Total Time | **151 hours** |
 | Last Updated | Wednesday, December 30, 2026 |
 
 ## How This Works
